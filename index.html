@@ -15,57 +15,104 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The DoSomethingElse icon above the words: More life. Less scrolling.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5cc6e6">
 <link rel="icon" href="images/icon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="hero">
-  <div class="wrap" style="display:block">
-    <nav class="top"><a class="brand" href="./">DoSomethingElse</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <img class="cloud c1" src="images/scene/cloud-a.svg" alt=""><img class="cloud c2" src="images/scene/cloud-b.svg" alt=""><img class="cloud c3" src="images/scene/cloud-a.svg" alt=""><img class="cloud c4" src="images/scene/cloud-b.svg" alt=""><img class="cloud c5" src="images/scene/cloud-a.svg" alt=""><img class="cloud c6" src="images/scene/cloud-b.svg" alt="">
+  <div class="stars" aria-hidden="true"><i style="left:9%;top:16%;--s:18px;--d:0.0s"></i><i style="left:23%;top:33%;--s:30px;--d:1.3s"></i><i style="left:16%;top:56%;--s:20px;--d:2.6s"></i><i style="left:31%;top:51%;--s:14px;--d:3.9s"></i><i style="left:68%;top:46%;--s:16px;--d:0.2s"></i><i style="left:78%;top:36%;--s:34px;--d:1.5s"></i><i style="left:86%;top:55%;--s:20px;--d:2.8s"></i><i style="left:92%;top:18%;--s:16px;--d:4.1s"></i><i style="left:64%;top:33%;--s:10px;--d:0.4s"></i><i style="left:34%;top:46%;--s:12px;--d:1.7s"></i></div>
+  <nav class="top"><a class="brand" href="./"><img src="images/apple-touch-icon.png" alt="" width="36" height="36">DoSomethingElse</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  <div class="intro">
+    <h1>More life. <span>Less scrolling.</span></h1>
+    <p>DoSomethingElse blocks the apps that pull you in, so you can get back to everything else.</p>
+    <div class="cta"><a class="btn" href="https://apps.apple.com/app/id6834573657">Download on the App Store</a><span>Free to download for iPhone. Coming soon to Android.</span></div>
   </div>
-  <div class="wrap">
-    <img src="images/icon.png" alt="DoSomethingElse icon: a figure meditating in front of the sun">
-    <div>
-      <h1>DoSomethingElse</h1>
-      <p class="tag">More life. Less scrolling.</p>
-      <p class="sub">An iPhone app blocker with no account and no ads. Nothing leaves your phone. Blocking is free; schedules come with Plus.</p>
-      <div class="cta">
-        <a class="btn" href="https://apps.apple.com/app/id6834573657">Download on the App Store</a>
-        <span style="opacity:.85">Coming soon to Android.</span>
-      </div>
-    </div>
+  <div class="scene" role="img" aria-label="A person meditating inside a clear bubble in front of the rising sun, with hills all around">
+    <img class="sun" src="images/scene/sun.svg" alt="">
+    <img class="hill far" src="images/scene/hill-far.svg" alt="" data-drift=".10">
+    <img class="hill mid" src="images/scene/hill-mid.svg" alt="" data-drift=".05">
+    <img class="bubble" src="images/scene/bubble.svg" alt="">
+    <img class="figure" src="images/scene/figure.svg" alt="">
+    <img class="hill near" src="images/scene/hill-near.svg" alt="">
+    <img class="fronds" src="images/scene/fronds.svg" alt=""><img class="fronds right" src="images/scene/fronds.svg" alt="">
+    <img class="hill front" src="images/scene/hill-front.svg" alt="">
   </div>
 </header>
 
-<main class="wrap">
-  <div class="grid">
-    <div class="card"><h3>Lists</h3><p>Group apps into lists like Social, Games or News, picked with Apple's own picker.</p></div>
-    <div class="card"><h3>Quick sessions</h3><p>Pick a list, pick a length, go. Two taps from the home screen.</p></div>
-    <div class="card"><h3>Schedules</h3><p>Block lists automatically at the same times each week. Work hours, evenings, overnight. Part of Plus.</p></div>
-    <div class="card"><h3>Allow-only mode</h3><p>Flip it around and block everything except the apps you choose.</p></div>
-    <div class="card"><h3>Breaks</h3><p>Take a short break when you really need one. Blocking comes back on its own.</p></div>
-    <div class="card"><h3>Friction, not lock-in</h3><p>Ending early takes effort on purpose: hold a button, type a sentence, or lock the session entirely.</p></div>
+<main>
+<section class="ideas">
+  <img class="fold" src="images/scene/fold-green.svg" alt="">
+  <h2>There is so much else to do</h2>
+  <p class="lead">Block the scroll for an hour and see what fills the space.</p>
+  <ul class="bubbles">
+    <li><img src="images/ideas/water.webp" alt="" width="560" height="560" loading="lazy"><span>Water a plant</span></li>
+    <li><img src="images/ideas/draw.webp" alt="" width="560" height="560" loading="lazy"><span>Draw whatever is in front of you</span></li>
+    <li><img src="images/ideas/stretch.webp" alt="" width="560" height="560" loading="lazy"><span>Stretch and look at the sky</span></li>
+    <li><img src="images/ideas/coffee.webp" alt="" width="560" height="560" loading="lazy"><span>Make a coffee and drink it slowly</span></li>
+    <li><img src="images/ideas/bike.webp" alt="" width="560" height="560" loading="lazy"><span>Go for a ride</span></li>
+    <li><img src="images/ideas/read.webp" alt="" width="560" height="560" loading="lazy"><span>Read ten pages of a book</span></li>
+  </ul>
+  <div class="spark">
+    <p id="idea" aria-live="polite">Take a walk around the block</p>
+    <button class="btn" id="another" type="button">Something else</button>
   </div>
+</section>
 
-  <div class="shots">
-    <img src="images/2-now-blocking.png" alt="The Now screen while blocking">
-    <img src="images/4-quick-session.png" alt="The Now screen with a quick session ready">
-    <img src="images/3-schedules.png" alt="Weekly schedules">
+<section class="how">
+  <img class="hill edge" src="images/scene/hill-teal.svg" alt="">
+  <img class="fold" src="images/scene/fold-teal.svg" alt="">
+  <h2>Two taps and the noise stops</h2>
+  <p class="lead">Pick a list, pick a length, go.</p>
+  <ol class="phones">
+    <li><div class="phone"><img src="images/4-quick-session.png" alt="The Now screen with nothing blocked, a quick session ready and the week so far" width="600" height="1304" loading="lazy"></div><h3>Quick sessions</h3><p>Group apps into lists like Social, Games or News, then block a list right from the home screen.</p></li>
+    <li><div class="phone"><img src="images/2-now-blocking.png" alt="The Now screen while apps are blocked, with an idea for something else to do" width="600" height="1304" loading="lazy"></div><h3>Breaks</h3><p>Take a short break when you really need one. Blocking comes back on its own.</p></li>
+    <li><div class="phone"><img src="images/3-schedules.png" alt="Weekly schedules for work hours and winding down" width="600" height="1304" loading="lazy"></div><h3>Schedules</h3><p>Block lists at the same times each week: work hours, evenings, overnight. Part of Plus.</p></li>
+  </ol>
+  <div class="pair">
+    <div><h3>Allow-only mode</h3><p>Flip it around and block everything except the apps you choose.</p></div>
+    <div><h3>Friction, not lock-in</h3><p>Ending early takes effort on purpose: hold a button, type a sentence, or lock the session entirely.</p></div>
   </div>
+</section>
 
-  <h2>Honest about the limits</h2>
-  <p class="honest">DoSomethingElse uses Apple's Screen Time controls to block apps. iOS always lets you turn that access off in Settings. The app can't stop you, and it doesn't pretend to. It just makes the quick way out a little slower, so the choice is yours again.</p>
+<section class="night">
+  <img class="hill edge" src="images/scene/hill-night.svg" alt="">
+  <div class="stars" aria-hidden="true"><i style="left:3%;top:24%;--s:20px;--d:0.0s"></i><i style="left:33%;top:96%;--s:14px;--d:1.3s"></i><i style="left:70%;top:93%;--s:18px;--d:2.6s"></i><i style="left:49%;top:4%;--s:24px;--d:3.9s"></i><i style="left:62%;top:3%;--s:16px;--d:0.2s"></i><i style="left:88%;top:6%;--s:22px;--d:1.5s"></i><i style="left:96%;top:40%;--s:18px;--d:2.8s"></i><i style="left:4%;top:72%;--s:14px;--d:4.1s"></i><i style="left:48%;top:88%;--s:16px;--d:0.4s"></i><i style="left:94%;top:82%;--s:24px;--d:1.7s"></i><i style="left:24%;top:93%;--s:20px;--d:3.0s"></i></div>
+  <div class="cols">
+    <div>
+      <h2>Blocking is free</h2>
+      <p>Make lists, start sessions and take breaks without paying anything.</p>
+      <p>Schedules come with DoSomethingElse Plus: <strong>$4.99 a year</strong> in the US, with a one-week free trial.</p>
+      <p>Downloaded DoSomethingElse before Plus existed? Your schedules stay free. Thank you for being here early.</p>
+    </div>
+    <div>
+      <h2>Nothing leaves your phone</h2>
+      <p>No account, no ads, no server, no analytics and nothing to sell about you.</p>
+      <h3>Honest about the limits</h3>
+      <p>DoSomethingElse uses Apple's Screen Time controls to block apps. iOS always lets you turn that access off in Settings. The app can't stop you, and it doesn't pretend to. It just makes the quick way out a little slower, so the choice is yours again.</p>
+    </div>
+  </div>
+</section>
 
-  <h2>Pricing</h2>
-  <p class="prose">Blocking is free. Make lists, start sessions and take breaks without paying anything.</p>
-  <p class="prose">Schedules come with DoSomethingElse Plus: $4.99 a year in the US, with a one-week free trial. It does what other app blockers do, for a fraction of the price. There is still no server, no analytics and nothing to sell about you.</p>
-  <p class="prose">Downloaded DoSomethingElse before Plus existed? Your schedules stay free. Thank you for being here early.</p>
+<section class="dawn">
+  <h2>Go and do something else</h2>
+  <div class="cta"><a class="btn" href="https://apps.apple.com/app/id6834573657">Download on the App Store</a></div>
+  <img class="sun" src="images/scene/sun.svg" alt="">
+  <img class="hill far" src="images/scene/hill-far.svg" alt="">
+  <img class="hill mid" src="images/scene/hill-mid.svg" alt="">
+  <img class="hill near" src="images/scene/hill-mint.svg" alt="">
+  <img class="fronds" src="images/scene/fronds.svg" alt=""><img class="fronds right" src="images/scene/fronds.svg" alt="">
+  <img class="hill front" src="images/scene/hill-ground.svg" alt="">
+</section>
 </main>
 
-<footer class="wrap">
+<footer>
   <nav><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
   <p>DoSomethingElse. More life. Less scrolling.</p>
 </footer>
+<script src="site.js"></script>
 </body>
 </html>
