@@ -160,8 +160,7 @@ footer p { margin-top: 8px; }
   .phones, .cols, .pair { grid-template-columns: 1fr; }
   .phones li:nth-child(2) { margin-top: 0; }
   .night .stars i:not(:nth-child(2), :nth-child(3), :nth-child(11)), .hero .stars i:nth-child(3) { display: none; }
-  .phone img { aspect-ratio: 600 / 960; }
-  .phones li:nth-child(2) .phone img { aspect-ratio: 600 / 1110; }
+  .phones li:last-child .phone img { aspect-ratio: 600 / 860; }
   .hill.edge { height: 230px; bottom: calc(100% - 90px); }
   .ideas, .how { padding-bottom: 170px; }
   .c4, .c6 { display: none; }
