@@ -92,9 +92,8 @@ nav.top .brand { display: flex; align-items: center; gap: 10px; margin-right: au
 /* Meadow */
 section { position: relative; padding: clamp(56px, 8vw, 110px) var(--gutter); text-align: center; }
 .ideas { background: linear-gradient(var(--meadow), #d9f2b4 45%, #8fd6a4); padding-bottom: 230px; }
-.bubbles { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 34px clamp(20px, 3.4vw, 56px); max-width: 1240px; margin: 50px auto 0; }
-.bubbles li { width: var(--s); font-weight: 800; line-height: 1.25; }
-.bubbles li:nth-child(even) { translate: 0 26px; }
+.bubbles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px clamp(28px, 6vw, 90px); max-width: 940px; margin: 50px auto 0; }
+.bubbles li { font-weight: 800; line-height: 1.25; text-wrap: balance; }
 .bubbles img {
   width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; margin-bottom: 14px;
   border: 5px solid #fff; box-shadow: 0 0 0 9px rgb(255 255 255 / .35), inset 0 0 0 4px #fff;
@@ -156,9 +155,8 @@ footer p { margin-top: 8px; }
 .ground { padding-top: 10px; }
 
 @media (max-width: 760px) {
-  .bubbles { gap: 26px 20px; }
-  .bubbles li { width: calc(50% - 10px); font-size: 17px; }
-  .bubbles li:last-child { width: 62%; }
+  .bubbles { grid-template-columns: 1fr 1fr; gap: 32px 28px; }
+  .bubbles li { font-size: 17px; }
   .phones, .cols, .pair { grid-template-columns: 1fr; }
   .phones li:nth-child(2) { margin-top: 0; }
   .night .stars i:not(:nth-child(2), :nth-child(3), :nth-child(11)), .hero .stars i:nth-child(3) { display: none; }
