@@ -112,6 +112,8 @@ section > :not(img, .stars) { position: relative; }
 .phone img { width: 100%; height: auto; aspect-ratio: 600 / 1110; object-fit: cover; object-position: top; border-radius: 38px 38px 0 0; }
 .how h3 + p { max-width: 20em; margin: 8px auto 0; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; max-width: 860px; margin: 72px auto 0; }
+.tongues { max-width: 860px; margin: 72px auto 0; }
+.tongues ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 30px; max-width: 620px; margin: 16px auto 0; font-size: 21px; font-weight: 700; }
 
 /* Night */
 .night { background: var(--ink); color: #e4f3f5; padding-top: 50px; }
